@@ -1,0 +1,19 @@
+{
+    "name": "MedisCare SIMRS",
+    "short_name": "MedisCare",
+    "description": "Sistem Informasi Manajemen Rumah Sakit MedisCare",
+    "lang": "id",
+    "start_url": "/dashboard",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#f8fafc",
+    "theme_color": "#0f766e",
+    "icons": [
+        {
+            "src": "/images/mediscare-icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}
